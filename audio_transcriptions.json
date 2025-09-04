@@ -2,72 +2,63 @@
   "audio_documents": [
     {
       "name": "9622080430008612595100289522362016",
-      "transcription": "Men's sport shoes - 4"
+      "transcription": "Чотири пари чоловічих кросовок"
     },
     {
       "name": "9405550206204003360413",
-      "transcription": "Doll - 1"
-    },
-    {
-      "name": "9622080430003771012200456871132599",
-      "transcription": "Perfumes - 9"
+      "transcription": "Одна лялька"
     },
     {
       "name": "1ZA5Y7351303170310",
-      "transcription": "Kids shoes - 2"
+      "transcription": "Дві пари дитячих крос"
     },
     {
       "name": "20799239590260146363815222",
-      "transcription": "Cosmetics - 1"
+      "transcription": "Один спрей"
     },
     {
       "name": "9621091390005083861800456038981771",
-      "transcription": "T-Shirt - 5"
+      "transcription": "П'ять футболок"
     },
     {
       "name": "1LSCXO505090357",
-      "transcription": "Pajama - 1"
+      "transcription": "Одна піжама"
     },
     {
       "name": "9621091390005083861800456038997038",
-      "transcription": "Sweater - 2"
+      "transcription": "Дві кофти"
     },
     {
       "name": "20799239590260146363919005",
-      "transcription": "Cosmetics - 2"
+      "transcription": "Два спреї"
     },
     {
       "name": "9621091390005083861800456038947607",
-      "transcription": "T-Shirts - 3"
+      "transcription": "Три футболки"
     },
     {
       "name": "9261290335961617170770",
-      "transcription": "Vinyle Plate - 1"
+      "transcription": "Одна вінілова пластинка"
     },
     {
       "name": "9436211206079871286765",
-      "transcription": "Perfume - 1"
+      "transcription": "Один парфум"
     },
     {
       "name": "1LS731007261572",
-      "transcription": "Cosmetics - 1, Pajamas - 2, T-Shirt - 7"
+      "transcription": "Один спрей две піжами семь футболок"
     },
     {
       "name": "20799434608105463743159189",
-      "transcription": "Board game - 1"
+      "transcription": "Одна настільна гра"
     },
     {
       "name": "9622085030005032557700461289842229",
-      "transcription": "Sports shoes - 5"
+      "transcription": "Кросовкі п'ять одиниць"
     },
     {
       "name": "9632080170677914238600455014765798",
-      "transcription": "Cosmetics - 13"
+      "transcription": "Тринадцять спреїв"
     }
   ],
-  "metadata": {
-    "total_documents": 16,
-    "created_date": "2025-09-04T09:22:50Z",
-    "description": "Audio document transcriptions containing product names and quantities"
-  }
 }
